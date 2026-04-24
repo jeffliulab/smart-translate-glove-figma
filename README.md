@@ -1,0 +1,1 @@
+# smart-translate-glove-figma
