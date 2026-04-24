@@ -48,8 +48,8 @@
     pswpModule: () => import('https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.esm.min.js'),
     wheelToZoom: true,
     initialZoomLevel: 'fit',
-    secondaryZoomLevel: 2,
-    maxZoomLevel: 6,
+    secondaryZoomLevel: (z) => z.fit * 2,
+    maxZoomLevel: (z) => z.fit * 4,
   });
   lightbox.init();
 </script>
